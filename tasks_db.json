@@ -1,5 +1,36 @@
 [
   {
+    "id": "1795514317",
+    "clientName": "NARENDER KUMAR",
+    "phone": "XXXXXX5372",
+    "maskedPhone": "XXXXXX5372",
+    "phoneLast4": "5372",
+    "email": "ms***************6@gmail.com",
+    "maskedEmail": "ms***************6@gmail.com",
+    "serviceType": "DSC",
+    "reference": "MEHAK SHARMA",
+    "staffAssigned": "ANKIT",
+    "createdDate": "2026-11-24",
+    "targetDate": "2026-11-27",
+    "status": "Department Review",
+    "completed": false,
+    "stage": "3. Video Recording Verified",
+    "currentStage": "3. Video Recording Verified",
+    "currentStageIndex": 2,
+    "progress": 60,
+    "totalStages": 5,
+    "stages": [
+      "1. Docs & KYC Collected",
+      "2. Mobile & Email OTP Done",
+      "3. Video Recording Verified",
+      "4. Certificate Downloaded to Token",
+      "5. Token Handover / Delivered"
+    ],
+    "paymentStatus": "PENDING",
+    "deliverables": {},
+    "lastUpdated": "2026-11-24 15:21"
+  },
+  {
     "id": "1794469309",
     "clientName": "ARJUN SINGH CHAUHAN",
     "phone": "XXXXXX9128",
@@ -12,12 +43,12 @@
     "staffAssigned": "KANIKA",
     "createdDate": "2026-11-12",
     "targetDate": "2026-11-15",
-    "status": "In Progress",
+    "status": "Department Review",
     "completed": false,
-    "stage": "1. Docs & KYC Collected",
-    "currentStage": "1. Docs & KYC Collected",
-    "currentStageIndex": 0,
-    "progress": 20,
+    "stage": "4. Certificate Downloaded to Token",
+    "currentStage": "4. Certificate Downloaded to Token",
+    "currentStageIndex": 3,
+    "progress": 80,
     "totalStages": 5,
     "stages": [
       "1. Docs & KYC Collected",
@@ -28,7 +59,7 @@
     ],
     "paymentStatus": "PENDING",
     "deliverables": {},
-    "lastUpdated": "2026-11-18 23:40"
+    "lastUpdated": "2026-11-24 15:21"
   },
   {
     "id": "1794469148",
@@ -59,7 +90,7 @@
     ],
     "paymentStatus": "PENDING",
     "deliverables": {},
-    "lastUpdated": "2026-11-18 23:40"
+    "lastUpdated": "2026-11-24 15:21"
   },
   {
     "id": "1794469043",
@@ -90,7 +121,7 @@
     ],
     "paymentStatus": "PENDING",
     "deliverables": {},
-    "lastUpdated": "2026-11-18 23:40"
+    "lastUpdated": "2026-11-24 15:21"
   },
   {
     "id": "1793948080",
@@ -121,7 +152,7 @@
     ],
     "paymentStatus": "PENDING",
     "deliverables": {},
-    "lastUpdated": "2026-11-18 23:40"
+    "lastUpdated": "2026-11-24 15:21"
   },
   {
     "id": "1793947990",
@@ -152,7 +183,7 @@
     ],
     "paymentStatus": "PENDING",
     "deliverables": {},
-    "lastUpdated": "2026-11-18 23:40"
+    "lastUpdated": "2026-11-24 15:21"
   },
   {
     "id": "1793437581",
@@ -183,7 +214,7 @@
     ],
     "paymentStatus": "PENDING",
     "deliverables": {},
-    "lastUpdated": "2026-11-18 23:40"
+    "lastUpdated": "2026-11-24 15:21"
   },
   {
     "id": "1793437112",
@@ -218,7 +249,7 @@
       "Certificate Expiry Date": "2026-10-31",
       "User PIN / Password": "[CONFIDENTIAL - SENT DIRECTLY TO CLIENT]"
     },
-    "lastUpdated": "2026-11-18 23:40"
+    "lastUpdated": "2026-11-24 15:21"
   },
   {
     "id": "1793345418",
@@ -249,7 +280,7 @@
     ],
     "paymentStatus": "PAID",
     "deliverables": {},
-    "lastUpdated": "2026-11-18 23:40"
+    "lastUpdated": "2026-11-24 15:21"
   },
   {
     "id": "1792514478",
@@ -285,7 +316,7 @@
       "GST Portal Password": "[CONFIDENTIAL - SENT DIRECTLY TO CLIENT]",
       "Effective Date of Regn": "2026-10-30"
     },
-    "lastUpdated": "2026-11-18 23:40"
+    "lastUpdated": "2026-11-24 15:21"
   },
   {
     "id": "1792229700",
@@ -315,7 +346,7 @@
     ],
     "paymentStatus": "PENDING",
     "deliverables": {},
-    "lastUpdated": "2026-11-18 23:40"
+    "lastUpdated": "2026-11-24 15:21"
   },
   {
     "id": "1792229146",
@@ -346,7 +377,7 @@
     ],
     "paymentStatus": "PENDING",
     "deliverables": {},
-    "lastUpdated": "2026-11-18 23:40"
+    "lastUpdated": "2026-11-24 15:21"
   },
   {
     "id": "1792228904",
@@ -376,7 +407,7 @@
     ],
     "paymentStatus": "PENDING",
     "deliverables": {},
-    "lastUpdated": "2026-11-18 23:40"
+    "lastUpdated": "2026-11-24 15:21"
   },
   {
     "id": "1791971440",
@@ -406,7 +437,7 @@
     ],
     "paymentStatus": "PENDING",
     "deliverables": {},
-    "lastUpdated": "2026-11-18 23:40"
+    "lastUpdated": "2026-11-24 15:21"
   },
   {
     "id": "1791970564",
@@ -437,7 +468,7 @@
     ],
     "paymentStatus": "PENDING",
     "deliverables": {},
-    "lastUpdated": "2026-11-18 23:40"
+    "lastUpdated": "2026-11-24 15:21"
   },
   {
     "id": "1791889667",
@@ -473,7 +504,7 @@
       "GST Portal Password": "[CONFIDENTIAL - SENT DIRECTLY TO CLIENT]",
       "Effective Date of Regn": "2026-10-23"
     },
-    "lastUpdated": "2026-11-18 23:40"
+    "lastUpdated": "2026-11-24 15:21"
   },
   {
     "id": "1791890225",
@@ -503,7 +534,7 @@
     ],
     "paymentStatus": "PENDING",
     "deliverables": {},
-    "lastUpdated": "2026-11-18 23:40"
+    "lastUpdated": "2026-11-24 15:21"
   },
   {
     "id": "1791478583",
@@ -538,7 +569,7 @@
       "GST Portal Username": "na",
       "GST Portal Password": "[CONFIDENTIAL - SENT DIRECTLY TO CLIENT]"
     },
-    "lastUpdated": "2026-11-18 23:40"
+    "lastUpdated": "2026-11-24 15:21"
   },
   {
     "id": "1791363972",
@@ -573,7 +604,7 @@
       "Certificate Expiry Date": "2027-10-07",
       "User PIN / Password": "[CONFIDENTIAL - SENT DIRECTLY TO CLIENT]"
     },
-    "lastUpdated": "2026-11-18 23:40"
+    "lastUpdated": "2026-11-24 15:21"
   },
   {
     "id": "1791118685",
@@ -604,7 +635,7 @@
     ],
     "paymentStatus": "PENDING",
     "deliverables": {},
-    "lastUpdated": "2026-11-18 23:40"
+    "lastUpdated": "2026-11-24 15:21"
   },
   {
     "id": "1790686918",
@@ -640,7 +671,7 @@
       "GST Portal Password": "[CONFIDENTIAL - SENT DIRECTLY TO CLIENT]",
       "Effective Date of Regn": "2026-10-05"
     },
-    "lastUpdated": "2026-11-18 23:40"
+    "lastUpdated": "2026-11-24 15:21"
   },
   {
     "id": "1790400962",
@@ -673,7 +704,7 @@
     "deliverables": {
       "Allotted PAN Number": "Alloted"
     },
-    "lastUpdated": "2026-11-18 23:40"
+    "lastUpdated": "2026-11-24 15:21"
   },
   {
     "id": "1790248945",
@@ -704,7 +735,7 @@
     ],
     "paymentStatus": "PENDING",
     "deliverables": {},
-    "lastUpdated": "2026-11-18 23:40"
+    "lastUpdated": "2026-11-24 15:21"
   },
   {
     "id": "1790062110",
@@ -740,7 +771,7 @@
       "User PIN / Password": "[CONFIDENTIAL - SENT DIRECTLY TO CLIENT]",
       "Issuing Authority (eMudhra/VSign)": "SPEED SIGN CA"
     },
-    "lastUpdated": "2026-11-18 23:40"
+    "lastUpdated": "2026-11-24 15:21"
   },
   {
     "id": "1790015687",
@@ -770,7 +801,7 @@
     ],
     "paymentStatus": "PENDING",
     "deliverables": {},
-    "lastUpdated": "2026-11-18 23:40"
+    "lastUpdated": "2026-11-24 15:21"
   },
   {
     "id": "1789986941",
@@ -806,7 +837,7 @@
       "User PIN / Password": "[CONFIDENTIAL - SENT DIRECTLY TO CLIENT]",
       "Issuing Authority (eMudhra/VSign)": "SPEED SIGN"
     },
-    "lastUpdated": "2026-11-18 23:40"
+    "lastUpdated": "2026-11-24 15:21"
   },
   {
     "id": "1789986658",
@@ -842,7 +873,7 @@
       "User PIN / Password": "[CONFIDENTIAL - SENT DIRECTLY TO CLIENT]",
       "Issuing Authority (eMudhra/VSign)": "SPEED SIGN CA"
     },
-    "lastUpdated": "2026-11-18 23:40"
+    "lastUpdated": "2026-11-24 15:21"
   },
   {
     "id": "1789889875",
@@ -878,7 +909,7 @@
       "GST Portal Password": "[CONFIDENTIAL - SENT DIRECTLY TO CLIENT]",
       "Effective Date of Regn": "2026-10-01"
     },
-    "lastUpdated": "2026-11-18 23:40"
+    "lastUpdated": "2026-11-24 15:21"
   },
   {
     "id": "1789726049",
@@ -914,7 +945,7 @@
       "GST Portal Password": "[CONFIDENTIAL - SENT DIRECTLY TO CLIENT]",
       "Effective Date of Regn": "2026-10-01"
     },
-    "lastUpdated": "2026-11-18 23:40"
+    "lastUpdated": "2026-11-24 15:21"
   },
   {
     "id": "1789329174",
@@ -950,7 +981,7 @@
       "User PIN / Password": "[CONFIDENTIAL - SENT DIRECTLY TO CLIENT]",
       "Issuing Authority (eMudhra/VSign)": "SPEED SIGN CA"
     },
-    "lastUpdated": "2026-11-18 23:40"
+    "lastUpdated": "2026-11-24 15:21"
   },
   {
     "id": "1789066445",
@@ -981,7 +1012,7 @@
     ],
     "paymentStatus": "PENDING",
     "deliverables": {},
-    "lastUpdated": "2026-11-18 23:40"
+    "lastUpdated": "2026-11-24 15:21"
   },
   {
     "id": "1789065400",
@@ -1014,7 +1045,7 @@
     "deliverables": {
       "Allotted PAN Number": "DONE"
     },
-    "lastUpdated": "2026-11-18 23:40"
+    "lastUpdated": "2026-11-24 15:21"
   },
   {
     "id": "1789066069",
@@ -1050,7 +1081,7 @@
       "User PIN / Password": "[CONFIDENTIAL - SENT DIRECTLY TO CLIENT]",
       "Issuing Authority (eMudhra/VSign)": "SPEED SIGN CA"
     },
-    "lastUpdated": "2026-11-18 23:40"
+    "lastUpdated": "2026-11-24 15:21"
   },
   {
     "id": "1789066094",
@@ -1086,7 +1117,7 @@
       "User PIN / Password": "[CONFIDENTIAL - SENT DIRECTLY TO CLIENT]",
       "Issuing Authority (eMudhra/VSign)": "SPEED SIGN CA"
     },
-    "lastUpdated": "2026-11-18 23:40"
+    "lastUpdated": "2026-11-24 15:21"
   },
   {
     "id": "1789065573",
@@ -1122,6 +1153,6 @@
       "User PIN / Password": "[CONFIDENTIAL - SENT DIRECTLY TO CLIENT]",
       "Issuing Authority (eMudhra/VSign)": "SPEED SIGN CA"
     },
-    "lastUpdated": "2026-11-18 23:40"
+    "lastUpdated": "2026-11-24 15:21"
   }
 ]
